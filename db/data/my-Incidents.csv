@@ -1,0 +1,6 @@
+ID,Category,Status_code,AssignedTo_ID,AssignmentGroup,CreatedOn,Priority_code,SLAStatus_code,LastUpdatedOn,Age,Summary,createdAt,createdBy,modifiedAt,modifiedBy
+INC001,Network,2,U001,NetOps,2026-02-10T08:00:00Z,1,1,2026-02-10T09:00:00Z,1h,Router outage in Pune,2026-02-10T08:00:00Z,U001,2026-02-10T09:00:00Z,U001
+INC002,Application,3,U002,AppSupport,2026-02-11T10:15:00Z,2,2,2026-02-11T11:00:00Z,45m,Login service slow response,2026-02-11T10:15:00Z,U002,2026-02-11T11:00:00Z,U002
+INC003,Database,4,U003,DBTeam,2026-02-12T12:30:00Z,3,1,2026-02-12T13:30:00Z,1h,Backup job failed,2026-02-12T12:30:00Z,U003,2026-02-12T13:30:00Z,U003
+INC004,Security,5,U004,SecTeam,2026-02-13T14:00:00Z,1,2,2026-02-13T15:00:00Z,1h,Unauthorized access attempt detected,2026-02-13T14:00:00Z,U004,2026-02-13T15:00:00Z,U004
+INC005,Infrastructure,1,U005,InfraTeam,2026-02-14T09:45:00Z,4,1,2026-02-14T10:30:00Z,45m,Disk space threshold breached,2026-02-14T09:45:00Z,U005,2026-02-14T10:30:00Z,U005

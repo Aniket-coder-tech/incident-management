@@ -1,0 +1,6 @@
+code,text,name,descr
+1,Assigned,Assigned,Ticket has been assigned to a user or group
+2,Open,Open,Ticket is newly created and awaiting action
+3,In Progress,InProgress,Ticket is actively being worked on
+4,Pending,Pending,Ticket is on hold awaiting input or resolution from another party
+5,Closed,Closed,Ticket has been resolved and formally closed

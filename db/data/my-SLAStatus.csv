@@ -1,0 +1,3 @@
+code,text,name,descr
+1,Within SLA,WithinSLA,The incident or problem is still within the agreed SLA timeframe
+2,Breached,Breached,The incident or problem has exceeded the agreed SLA timeframe

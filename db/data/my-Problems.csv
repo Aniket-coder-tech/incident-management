@@ -1,0 +1,4 @@
+ID,Category,Status_code,AssignedTo_ID,AssignmentGroup,CreatedOn,Priority_code,SLAStatus_code,LastUpdatedOn,Age,Summary,createdAt,createdBy,modifiedAt,modifiedBy
+PRB001,Network,3,U001,NetOps,2026-02-10T08:30:00Z,1,1,2026-02-10T09:30:00Z,1h,Recurring router instability,2026-02-10T08:30:00Z,U001,2026-02-10T09:30:00Z,U001
+PRB002,Application,4,U002,AppSupport,2026-02-11T11:00:00Z,2,2,2026-02-11T12:00:00Z,1h,Multiple login failures reported,2026-02-11T11:00:00Z,U002,2026-02-11T12:00:00Z,U002
+PRB003,Database,2,U003,DBTeam,2026-02-12T13:15:00Z,3,1,2026-02-12T14:00:00Z,45m,Slow query performance across cluster,2026-02-12T13:15:00Z,U003,2026-02-12T14:00:00Z,U003

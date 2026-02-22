@@ -1,0 +1,5 @@
+code,text,name,descr
+1,High,P1,Highest priority – requires immediate attention
+2,Medium,P2,Moderate priority – should be resolved soon
+3,Low,P3,Low priority – can be scheduled later
+4,Very Low,P4,Minimal priority – informational or minor issue

@@ -1,0 +1,19 @@
+{
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.anglouser",
+      "description": "anglouser"
+    }
+  ],
+  "attributes": [],
+  "role-templates": [
+    {
+      "name": "anglouser",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.anglouser"
+      ],
+      "attribute-references": []
+    }
+  ]
+}

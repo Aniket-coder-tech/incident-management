@@ -1,0 +1,6 @@
+ID,Username,FullName,Email,Role,Tenant,createdAt,createdBy,modifiedAt,modifiedBy
+U001,admin,Admin User,admin@example.com,IncidentAdmin,tenantA,2026-02-10T08:00:00Z,system,2026-02-10T08:00:00Z,system
+U002,user1,User One,user1@example.com,IncidentViewer,tenantA,2026-02-11T09:00:00Z,system,2026-02-11T09:00:00Z,system
+U003,dbAdmin,Database Admin,dbadmin@example.com,DBTeam,tenantB,2026-02-12T10:00:00Z,system,2026-02-12T10:00:00Z,system
+U004,secOps,Security Ops,secops@example.com,SecTeam,tenantC,2026-02-13T11:00:00Z,system,2026-02-13T11:00:00Z,system
+U005,infraLead,Infra Lead,infralead@example.com,InfraTeam,tenantA,2026-02-14T12:00:00Z,system,2026-02-14T12:00:00Z,system
